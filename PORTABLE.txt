@@ -1,0 +1,5 @@
+Este archivo indica que MediaCatalog esta ejecutandose en modo portable. 
+Todos los datos se almacenan en esta carpeta. 
+ 
+MediaCatalog v11.0 - Modo Portable 
+Fecha de creacion: 26/09/2025 15:00:23,64 
